@@ -10,12 +10,19 @@ List every discrete decision or action in your agent's workflow, then score each
 
 | Decision / action | Reversibility (H/M/L) | Blast radius (H/M/L) | Measurability (H/M/L) | Above / Below | HITL? |
 |---|---|---|---|---|---|
-| _Pull project state + recent GitHub/Jira activity_ | H | L | H | Below | · |
-| _Draft the weekly leadership status update_ | H | M | M | Below | spot-check |
-| _Propose next sprint's stories from the PRD (within cap)_ | M | M | M | Below | spot-check |
-| _Post the update to a channel / commit a ship date_ | L | H | M | Above | required |
-| _Mark a launch gate green / merge or close a ticket_ | L | H | M | Above | required |
-| _…_ | | | | | |
+| 1. Pull project state + activity | H | L | H | Below | · |
+| 2. Decide relevant context | H | M | L | Above | required |
+| 3. Draft the update | H | L | M | Below | spot-check |
+| 4. Decide tone / commitment level | L | H | M | Above | required |
+| 5. Flag at-risk / escalation | H | L | H\* | Below | spot-check (until flagging is rule-based) |
+| 6. Choose what to escalate | L | H | L | Above | required |
+| 7. Propose a story batch (capped) | H | L | M | Below | required |
+| 8a. Post a routine update | L | M | H† | Above | required |
+| 8b. Approve a company-wide update | L | H | M‡ | Above | required |
+
+\* Assumes flags are set in a near-deterministic way, based on rules.
+† Scores the act of posting only. Content accuracy is covered by #2–#4.
+‡ Approval includes judging whether the message is right for the whole company, which is harder to verify than the act of posting.
 
 ## Agent anatomy (sketch)
 
