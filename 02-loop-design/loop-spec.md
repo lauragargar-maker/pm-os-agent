@@ -9,21 +9,24 @@
 
 ## 1. Trigger & loop type
 
-**Chosen type:** _heartbeat · cron · hook · goal_
+**Chosen type:** cron + hook
 
-_Why this type? (e.g. a Monday-morning cron that assembles the weekly update, plus a hook on a new PRD to propose stories.)_
+Cron: every Monday morning, to get ready for the weekly leadership meeting on Tuesdays.
+Hook: in case the VP of Product asks for an ad-hoc update.
 
 ## 2. Goal / definition of done
 
-_What outcome is this loop responsible for? For a goal loop, what validation says "done"? (e.g. a status update grounded in real activity, queued for review, nothing posted.)_
+Status update including the main progress in the key projects, the green/amber/red
+signal, the specific proposed user stories, and the message to share with leadership
+via email (not sent until validated by a human).
 
 ## 3. Stop conditions
 
 | Condition | What it looks like | What happens |
 |---|---|---|
-| **Success** | _…_ | _…_ |
-| **Stuck / give up** | _…_ | _escalate / log / halt_ |
-| **Escalate to human** | _…_ | _HITL checkpoint (from agent-line-map)_ |
+| **Success** | The first draft is ready, including the tone and commitments | Queued for my review; nothing sent |
+| **Stuck / give up** | The agent cannot access any of the key input data | Stop and notify me. Do not write with what it has at hand, nor make things up |
+| **Escalate to human** | A project is identified as blocked, or a project is signaled as red | Flag it to me (HITL checkpoint) |
 
 ## 4. State
 
